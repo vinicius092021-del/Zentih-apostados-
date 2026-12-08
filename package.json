@@ -1,0 +1,14 @@
+
+{
+  "name": "zenith-1v1",
+  "version": "1.0.0",
+  "description": "Bot oficial de partidas 1v1 da Zenith",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
