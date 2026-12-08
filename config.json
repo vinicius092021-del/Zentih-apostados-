@@ -1,0 +1,9 @@
+
+{
+  "botName": "ZENITH 1V1",
+  "organization": "ZENITH",
+  "maxPlayers": 2,
+  "channelPrefix": "zenith-",
+  "manualPrizeDelivery": true,
+  "adminClosesChannelsOnly": true
+}
