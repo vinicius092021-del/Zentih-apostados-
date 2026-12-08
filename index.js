@@ -219,9 +219,7 @@ client.on("interactionCreate", async (interaction) => {
     if (interaction.customId === "zenith_fechar") {
       const membro = interaction.member;
 
-      const autorizado =
-        membro.permissions.has(PermissionFlagsBits.Administrator) ||
-        membro.id === process.env.ADMIN_ID;
+      const autorizado = interaction.user.id === process.env.ADMIN_ID;
 
       if (!autorizado) {
         return interaction.reply({
